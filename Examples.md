@@ -85,30 +85,6 @@
 	$ bash$$ icomplex to_real $(bash$$ icomplex square $i)
 	-1
 
-### Parsers: interpreting YAML documents in na(t)ive Bash code
-
-	$ # from http://yaml.org/spec/1.2/spec.html
-	$ cat sample.yaml
-	Date: 2001-11-23 15:03:17 -5
-	User: ed
-	Fatal:
-	  Unknown variable "bar"
-	Stack:
-	  - file: TopClass.py
-	    line: 23
-	    code: |
-	      x = MoreObject("345\n")
-	  - file: MoreClass.py
-	    line: 58
-	    code: |-
-	      foo = bar
-
-	$ source bashlet parser/yaml
-
-	$ bash$$ yaml get_by_key sample.yaml Stack__line
-	23
-	58
-
 ### User eXperience: enjoying a basic REPL cycle
 
 	$ source bashlet ux/repl
