@@ -1,6 +1,6 @@
 ### Basic interaction
 
-	$ source bashlet library/interact
+	$ source bashlets library/interact
 	$ bash$$ interact say_hello
 	
 	Hello, this is bashlets 1.0 speaking!
@@ -8,14 +8,14 @@
 
 ### Data types: generating a random printable string of arbitrary length
 
-	$ source bashlet datatype/string
+	$ source bashlets datatype/string
 
 	$ echo $(bash$$ string generate_random 32)
 	6J-%.v(M)`N_de&2fvdVd;yy R;FRt=[
 
 ### Data types: generating and validating UUIDs
 
-	$ source bashlet datatype/uuid
+	$ source bashlets datatype/uuid
 
 	$ bash$$ uuid create
 	2fc83419-df73-4cfd-bf9d-85634c8370fd
@@ -41,7 +41,7 @@
 
 ### Data types: comparing version strings
 
-	$ source bashlet datatype/version
+	$ source bashlets datatype/version
 
 	$ bash$$ version sort 1.44 1.4 1.4.4 1.4.4a 1.4-1234
 	1.4
@@ -52,7 +52,7 @@
 
 ### Cache: passing data around
 
-	$ source bashlet cache/fs
+	$ source bashlets cache/fs
 
 	$ cache=$(bash$$ fs create)
 
@@ -67,7 +67,7 @@
 
 ### Character streams: converting formats without external tools
 
-	$ source bashlet charstream/convert
+	$ source bashlets stream/convert
 
 	$ cat << ??? | bash$$ convert unix2dos | file -
 	> Shall I compare thee to a summer's day?
@@ -79,7 +79,7 @@
 
 ### Math: manipulating complex numbers
 
-	$ source bashlet math/icomplex
+	$ source bashlets math/icomplex
 
 	$ i=$(bash$$ icomplex create 0 1)
 	$ bash$$ icomplex to_real $(bash$$ icomplex square $i)
@@ -87,7 +87,7 @@
 
 ### User eXperience: enjoying a basic REPL cycle
 
-	$ source bashlet ux/repl
+	$ source bashlets ux/repl
 
 	$ bash$$ repl start
 	> quit
